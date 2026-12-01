@@ -1,0 +1,3099 @@
+{
+  "path": "device/xiaomi/fuxi-kernel",
+  "repository": "cloyuri_android_device_xiaomi_fuxi-kernel",
+  "source_revision": "3bbf5271ddf107fc0bacdb361da3a3f8274d009a",
+  "history": "current source snapshot; upstream ancestry is not included",
+  "excluded_files": [
+    {
+      "path": "Image",
+      "git_blob": "24056e46794f4646a72577eb1472266db30fd299",
+      "size": 41720320,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "arm_smmu.ko",
+      "git_blob": "ba479f02731709ca0b38f04a5f41261c5eb409ba",
+      "size": 2263216,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "bcl_pmic5.ko",
+      "git_blob": "04d5b870d99c59e018c957c6e9285da890c64c3f",
+      "size": 348312,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "bwmon.ko",
+      "git_blob": "4bc2c75578b789134febb513d44d83feb4ef919f",
+      "size": 631752,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "c1dcvs_scmi.ko",
+      "git_blob": "51e37605eafcc9ab9e784df9d4c6518d9588a0ea",
+      "size": 305216,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "c1dcvs_vendor.ko",
+      "git_blob": "0e515f1af57b46761f56557edd2cc5cf87d8b9a0",
+      "size": 272552,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "camcc-kalama.ko",
+      "git_blob": "9fcef7ad7d5a029cab5a09e175317584065c94dd",
+      "size": 557536,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "clk-dummy.ko",
+      "git_blob": "e6d590e091ef673519ac82332aa4a1e52ea2a176",
+      "size": 269432,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "clk-qcom.ko",
+      "git_blob": "9adacd0031dd0583bdc5e8cfe00ddd8908871d8f",
+      "size": 4797648,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "clk-rpmh.ko",
+      "git_blob": "d3fd530cafe0691f69b8bcb39924e546f5b78bef",
+      "size": 392440,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "cmd-db.ko",
+      "git_blob": "74fce5efe1866dd634ed9e8dee1b84088a6d30a6",
+      "size": 281376,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "cpu_hotplug.ko",
+      "git_blob": "82ca60fe70b92c707869c23468fcbb222ef0bc6f",
+      "size": 290352,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "cqhci.ko",
+      "git_blob": "281b4a981fd384a27f9c36748690287ce2d54a09",
+      "size": 666120,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "crypto-qti-common.ko",
+      "git_blob": "8ea3e112019df93824ff58e790f252ba89d01183",
+      "size": 362992,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "crypto-qti-hwkm.ko",
+      "git_blob": "ec583c3736d8f9fcb0d7d825eb0d77c51067e089",
+      "size": 154872,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dcc_v2.ko",
+      "git_blob": "6d7feccc4ae1d23690e5a6c9135ee13ea81e1dfe",
+      "size": 562576,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dcvs_fp.ko",
+      "git_blob": "016d741c746c9433676bd31f381b63bd695f507f",
+      "size": 270968,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "debug-regulator.ko",
+      "git_blob": "300070f2a2c38fb2e9bcb97658fceb477ed56a16",
+      "size": 476496,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "debug_symbol.ko",
+      "git_blob": "66a3ceb6f77ea020a70517bc694715292c396a30",
+      "size": 268656,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dispcc-crow.ko",
+      "git_blob": "7f72b7858dd166c8282860b3ef23da268a39b2d9",
+      "size": 449808,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dispcc-kalama.ko",
+      "git_blob": "aa022e17dcf500c80ae753f8060d266bb8a1ed38",
+      "size": 452088,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/babylon-sm8550-overlay--0x2bf8fecfa5d31866.dtbo",
+      "git_blob": "27ff4f61879f823b88d3a9f3d67047d3b246140f",
+      "size": 90563,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/babylon-sm8550-overlay-sde-display-mtp-kalama-audio-mtp--0x1a1f3e664093f9ec.dtbo",
+      "git_blob": "849af46efae0cd53577982c78e4fbd7ed41d1871",
+      "size": 376375,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/babylon-sm8550-overlay-sde-display-mtp-kalama-mm-mtp-camera-sensor-audio-mtp-kalama-audio-mtp-0x1f1380c5cc4050ad.dtbo",
+      "git_blob": "2b2fdc0572ffbb2d1474466b2172b6e8743d87e8",
+      "size": 473520,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/dtb.img",
+      "git_blob": "6e1546209df8da2de1f63f503f5dfa6a06f8d5a9",
+      "size": 4227912,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/dtbo.img",
+      "git_blob": "614abf7d148aba860997ea5e33e9b77d8972ce5f",
+      "size": 16158720,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/fuxi-sm8550-overlay--0x2bf8fecfa5d31866.dtbo",
+      "git_blob": "29d94135cad61a1e68560533a06c6f7a61b90ebe",
+      "size": 84259,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/fuxi-sm8550-overlay-sde-display-mtp-kalama-audio-mtp--0x1a1f3e664093f9ec.dtbo",
+      "git_blob": "34d0a76e961e224ee2cdde2239c1a78f6349684b",
+      "size": 356893,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/fuxi-sm8550-overlay-sde-display-mtp-kalama-mm-mtp-camera-sensor-kalama-audio-mtp-audio-mtp-0x1f1380c5cc4050ad.dtbo",
+      "git_blob": "c3399b9803ec4294ad547408d9f1d86ff6173160",
+      "size": 435387,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/ishtar-sm8550-overlay--0x2bf8fecfa5d31866.dtbo",
+      "git_blob": "eeac782eb0ff62a4daebc4b50a065209a7931968",
+      "size": 89753,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/ishtar-sm8550-overlay-sde-display-mtp-kalama-audio-mtp--0x1a1f3e664093f9ec.dtbo",
+      "git_blob": "cce55d43e1ac33b6fe32cbefe0ddfdf94a83475f",
+      "size": 451516,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/ishtar-sm8550-overlay-sde-display-mtp-kalama-mm-mtp-camera-sensor-audio-mtp-kalama-audio-mtp-0x1f1380c5cc4050ad.dtbo",
+      "git_blob": "23d179a68d8070c5be727819f2e87fc9422b2b0e",
+      "size": 539289,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-atp-overlay-0x607751b43692d7bf.dtbo",
+      "git_blob": "9e8af0a1de071f3919f2c2307100893e62fedef0",
+      "size": 66890,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-atp-overlay-audio-0x1202fdff03c3719.dtbo",
+      "git_blob": "b3bb5c32dce219fa69b9f7db4a8339cd0623e61e",
+      "size": 137661,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-atp-overlay-sde-display-mm-audio-0x6e79b68d28a640d2.dtbo",
+      "git_blob": "8561f18acd94dfa6379ef90deccb4b5506bf8d15",
+      "size": 314394,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-baagha-cdp-overlay.dtbo",
+      "git_blob": "45cec3a079135be0e69dcc0e666a7de7bdd359b5",
+      "size": 68320,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-baagha-mtp-overlay.dtbo",
+      "git_blob": "0101db2163abc888ac63dace7b546929df7e5064",
+      "size": 69515,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-cdp-nfc-overlay-0x4546d31dd3f21c0e.dtbo",
+      "git_blob": "93d43d950d950e586729ee8e5bf4a14f79fa534e",
+      "size": 65707,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-cdp-nfc-overlay-sde-display-0x3576c9115d9b42d6.dtbo",
+      "git_blob": "051a21b18fca75d7cb720a188d4e420467f358f9",
+      "size": 244351,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-cdp-nfc-overlay-sde-display-mm-audio--0x7b49d773723e302.dtbo",
+      "git_blob": "097ae9e61120e617fd8e81bb06ee7c0513f354f0",
+      "size": 316596,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-cdp-overlay-0x1b8f1eb53d3687af.dtbo",
+      "git_blob": "a78b517bc0bcc033ce1d1ee58119e3696ad06981",
+      "size": 65695,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-cdp-overlay-sde-display-audio-camera-sensor--0x43c8031f092018f7.dtbo",
+      "git_blob": "e4a6b998bddfa3647c9a743901878411fcff8abe",
+      "size": 348843,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-cdp-overlay-sde-display-mm-audio-camera-sensor-0x2991838e2f49f0c2.dtbo",
+      "git_blob": "76cfaa8a936df1271fb6b6ac9390fc7e4c77e99c",
+      "size": 349857,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-cdp-wsa883x-overlay--0xb28c50bd5b128df.dtbo",
+      "git_blob": "c47d415044e939db84826084c382f44c4f4a0285",
+      "size": 65703,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-cdp-wsa883x-overlay-sde-display-camera-sensor-0x5282036101212d7a.dtbo",
+      "git_blob": "c6b9ca48d26115b2fb9dc3c09a7c51b7bd898a16",
+      "size": 277620,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-cdp-wsa883x-overlay-sde-display-mm-audio-camera-sensor-0x5260b794ec6207a2.dtbo",
+      "git_blob": "b685adac9870c299628b1c86c0adab6416e8ad0c",
+      "size": 352245,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-mtp-nfc-overlay--0x20f1e7d82b30641b.dtbo",
+      "git_blob": "5925357b9bd998e7c06cd8c9c26cf96e3d6744d2",
+      "size": 66902,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-mtp-nfc-overlay-sde-display--0x4c22422b45f145a1.dtbo",
+      "git_blob": "42701a4cb8ce167d632d2d7672ae13a73be99699",
+      "size": 242679,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-mtp-nfc-overlay-sde-display-mm-audio-0x7f95aa8779b9d567.dtbo",
+      "git_blob": "1116f09393de4066711de496f072b1e816a3e1c6",
+      "size": 314378,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-mtp-overlay--0x2bf8fecfa5d31866.dtbo",
+      "git_blob": "aec30061936f8fe0eb081d67a096a21b10f02796",
+      "size": 66928,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-mtp-overlay-sde-display-audio-camera-sensor--0x1a1f3e664093f9ec.dtbo",
+      "git_blob": "b7244cff30e28e6b7a152340de31f9085f02cbfd",
+      "size": 346655,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-mtp-overlay-sde-display-mm-audio-camera-sensor-0x1f1380c5cc4050ad.dtbo",
+      "git_blob": "6dc32cb76fd3f4b9fadf915a17a5e5fe5cf97f65",
+      "size": 347677,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-pinn-cdp-overlay.dtbo",
+      "git_blob": "981a70436194c4e5f0ce18d8601a8a644222106f",
+      "size": 327154,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-pinn-mtp-overlay.dtbo",
+      "git_blob": "715fa76adf156fad965e31ee339c567c5d8d8803",
+      "size": 1450297,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-qcm.dtb",
+      "git_blob": "16bf9d79cf56d9f68cb071d3689af46e99cf2ccd",
+      "size": 538173,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-qrd-overlay-0x18773dc351aa5744.dtbo",
+      "git_blob": "afc40f3cb0e3469fe30a03f210da3fe9c5cea66d",
+      "size": 67253,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-qrd-overlay-sde-display-mm-audio-camera-sensor-0x1438341599a9524c.dtbo",
+      "git_blob": "28386291f786cf9cbcc08389dd05c7a0dca33c28",
+      "size": 340182,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-rcm-overlay--0x4be0827b03ccbd22.dtbo",
+      "git_blob": "54548d9b27551e19ac4d3a7220bdc52103f5907d",
+      "size": 67693,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-rcm-overlay-sde-display-audio-camera-sensor-cdp-0x617f9c6fff09f1f.dtbo",
+      "git_blob": "029a7135132d5e36f977d69fa836fd43240ccda3",
+      "size": 351157,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-rcm-overlay-sde-display-mm-audio-camera-sensor-cdp--0x5bd1d8538ee2bc32.dtbo",
+      "git_blob": "ca59e348c0796c9807d6174b690919a20487e39c",
+      "size": 352171,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-rumi-overlay.dtbo",
+      "git_blob": "d5119e7e9f9f539304ebe6a0f279130a01a50564",
+      "size": 289311,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-sg-hhg-overlay.dtbo",
+      "git_blob": "0a7e595368a658bc3ce1ce87891799f701d0310b",
+      "size": 329999,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-sg.dtb",
+      "git_blob": "78bcde1cba4787dda64aac9d7c0960302aeec6df",
+      "size": 520952,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama-v2.dtb",
+      "git_blob": "750cf7a8a43ee36b91a456fae075a5ea3f761f2f",
+      "size": 521727,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalama.dtb",
+      "git_blob": "46ce81c42363ffc0930c9448fcc276c552dc9483",
+      "size": 540163,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalamap-aim300-overlay.dtbo",
+      "git_blob": "d09bf29c03b29d35f137a3bb07ecd7d9ddbf4c0e",
+      "size": 73268,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalamap-hdk-overlay-0x78000ea93ad8ac02.dtbo",
+      "git_blob": "14eade807b995b49b60c24c9be272760dcd75321",
+      "size": 67635,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalamap-hdk-overlay-kalama-sde-display-kalama-audio-kalama-camera-sensor-0x103a59ea3c99950e.dtbo",
+      "git_blob": "6f8557a73218fdf13b4571c7dae7994b1276d5f0",
+      "size": 340497,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalamap-hdk-overlay-kalama-sde-display-kalama-mm-kalama-audio-kalama-camera-sensor--0x35ea6a774f3a03f3.dtbo",
+      "git_blob": "c0c4c901837b5e57e6f395178bfcbd8b63affdcb",
+      "size": 341503,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalamap-qcs.dtb",
+      "git_blob": "cfcb97bcd8901e07e8b1d7b9eb8b2db18df98fea",
+      "size": 536383,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalamap-rb5-gen2-overlay.dtbo",
+      "git_blob": "023018ca7922de35843e111f2bbe2a69daea8c16",
+      "size": 82820,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalamap-sg-hhg-overlay.dtbo",
+      "git_blob": "f99849cc5378037e5a9e15e0e23dc98c8dd4fad1",
+      "size": 329254,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalamap-sg.dtb",
+      "git_blob": "f6b6634f89af65541dde12a97db1fde8206d6c27",
+      "size": 517089,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalamap-v2.dtb",
+      "git_blob": "1a40723e019ca59ffbdf5fe3114f874d0ac2f776",
+      "size": 517864,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/kalamap.dtb",
+      "git_blob": "9461f827ab7eb2a221f2b39d590ae7bb52f153bd",
+      "size": 535561,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/nuwa-sm8550-overlay--0x2bf8fecfa5d31866.dtbo",
+      "git_blob": "3e2261175d88b1ad7470d375b405f0781f49dbca",
+      "size": 82739,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/nuwa-sm8550-overlay-sde-display-mtp-kalama-audio-mtp--0x1a1f3e664093f9ec.dtbo",
+      "git_blob": "24b25544e08537145e3b9c8521094ea2f2346784",
+      "size": 487700,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/nuwa-sm8550-overlay-sde-display-mtp-kalama-mm-mtp-camera-sensor-audio-mtp-kalama-audio-mtp-0x1f1380c5cc4050ad.dtbo",
+      "git_blob": "2f042ce24af6477efa160779a7361787d58a9655",
+      "size": 570009,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/sheng-sm8550-overlay--0x2bf8fecfa5d31866.dtbo",
+      "git_blob": "1ec1244e007067b3bb4f20d6d9570f114e592d64",
+      "size": 226563,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/sheng-sm8550-overlay-sde-display-mtp-kalama-audio-mtp--0x1a1f3e664093f9ec.dtbo",
+      "git_blob": "3890a4dc762a32b1a70e60c9d76e8cc0ee6b553a",
+      "size": 491985,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/sheng-sm8550-overlay-sde-display-mtp-kalama-mm-mtp-camera-sensor-audio-mtp-kalama-audio-mtp-0x1f1380c5cc4050ad.dtbo",
+      "git_blob": "602a373552fe03cf2839bafca897f93d44edc37f",
+      "size": 561276,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/socrates-sm8550-overlay--0x2bf8fecfa5d31866.dtbo",
+      "git_blob": "1fc04d4de13b6f0ad9c3db68ca3ec91fc4473e98",
+      "size": 80272,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/socrates-sm8550-overlay-sde-display-mtp-kalama-audio-mtp--0x1a1f3e664093f9ec.dtbo",
+      "git_blob": "9d92a696b09a9644443a7456d71be87d2e1b783f",
+      "size": 350382,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/socrates-sm8550-overlay-sde-display-mtp-kalama-mm-mtp-audio-mtp-kalama-audio-mtp-camera-sensor-0x1f1380c5cc4050ad.dtbo",
+      "git_blob": "1b63a6346b1b41d32e64bac2247b36d35688d5be",
+      "size": 420789,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/vermeer-sm8550-overlay--0x2bf8fecfa5d31866.dtbo",
+      "git_blob": "07ae906fc03f71d9639da771c430785c3468a792",
+      "size": 79056,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/vermeer-sm8550-overlay-sde-display-mtp-kalama-audio-mtp--0x1a1f3e664093f9ec.dtbo",
+      "git_blob": "dde47bf56db8a2341de4c4e9101f0c91d9733ae8",
+      "size": 353052,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/vermeer-sm8550-overlay-sde-display-mtp-kalama-mm-mtp-audio-mtp-kalama-audio-mtp-camera-sensor-0x1f1380c5cc4050ad.dtbo",
+      "git_blob": "70122871846c32abc02527a76430fdfa10453133",
+      "size": 423399,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "dtbs/wangshu-sm8550-overlay.dtbo",
+      "git_blob": "6f43942f973ffc8d059ae05358a09a598b79fa04",
+      "size": 191850,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "gcc-crow.ko",
+      "git_blob": "54813550a7ae2ca1e40b61dfc61fd2f049760a6d",
+      "size": 529528,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "gcc-kalama.ko",
+      "git_blob": "456aa5ad0d86d1a5531a34bbeb9fbcc7de15323e",
+      "size": 541440,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "gdsc-regulator.ko",
+      "git_blob": "e4a7a7eb1d2feb6dd12fadfdb5c36e476b37d02e",
+      "size": 515768,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "gh_arm_drv.ko",
+      "git_blob": "98b4676d415b9f0d9f4dc6712c1025531c355393",
+      "size": 206136,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "gh_ctrl.ko",
+      "git_blob": "1027716f6d05e04c308f344befc0f09f5757dbab",
+      "size": 274736,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "gh_dbl.ko",
+      "git_blob": "7b075eac3c5ac6054bc810f7be9cfe45993845af",
+      "size": 194232,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "gh_msgq.ko",
+      "git_blob": "82f9514e9440ba94d9ab4382e35e0fee586853fc",
+      "size": 322192,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "gh_rm_drv.ko",
+      "git_blob": "739798e1db98137145f01ea8d796d88ea451d6b3",
+      "size": 1037952,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "gh_virt_wdt.ko",
+      "git_blob": "5da7475789515b786eaac36e775a07e5f838dc49",
+      "size": 276520,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "gunyah.ko",
+      "git_blob": "c39bcc0456c6e2561faa3dd4f6dc4a03d973728f",
+      "size": 1571728,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "host/lib/libfdt-1.6.0.so",
+      "git_blob": "12317b74b8f7e0e4f2955152564cb4dcbfe08f8e",
+      "size": 137096,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "host/lib/libfdt.so",
+      "git_blob": "369a4955a5b318e2cda826c8243dc2f33bbbb310",
+      "size": 11,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "hwkm.ko",
+      "git_blob": "1c9b383903c93c5283acf520c4533992971f5ef8",
+      "size": 165112,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "icc-bcm-voter.ko",
+      "git_blob": "4b7f31fa89e962494fad9e84da3ca26f69852f1b",
+      "size": 381944,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "icc-debug.ko",
+      "git_blob": "a773522dcf3e31282af4dd795d174be0ccc7f46c",
+      "size": 326568,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "icc-rpmh.ko",
+      "git_blob": "d6c6c37e019c4a8ba4c774c0d4a9dc328eeb9c07",
+      "size": 324520,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "iommu-logger.ko",
+      "git_blob": "228d5c3d306a6fb8c5fc351682e59a807a45fded",
+      "size": 281872,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kernel-abl/abl-userdebug/unsigned_abl.elf",
+      "git_blob": "4cadb3c84208b2fb9861f9ad2aaf3766a9459dd3",
+      "size": 208896,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kernel-uapi-headers.tar.gz",
+      "git_blob": "b0b133b4276c29e83f89092efc6adeff3d7a96ec",
+      "size": 1642994,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/babylon-sm8550-overlay.dtbo",
+      "git_blob": "93dac4fbe9901a23f0b5187e11c2d63f632deb1c",
+      "size": 90603,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/fuxi-sm8550-overlay.dtbo",
+      "git_blob": "876093c086311757bf57e281f16a6e06f1f8cd92",
+      "size": 84163,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/ishtar-sm8550-overlay.dtbo",
+      "git_blob": "2ad1df3bbf26c71a594a0b66911e6e244a6d8db2",
+      "size": 89793,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-atp-overlay.dtbo",
+      "git_blob": "74ad65299839015e6742bc1bde533b173c640b41",
+      "size": 66938,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-baagha-cdp-overlay.dtbo",
+      "git_blob": "45cec3a079135be0e69dcc0e666a7de7bdd359b5",
+      "size": 68320,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-baagha-mtp-overlay.dtbo",
+      "git_blob": "0101db2163abc888ac63dace7b546929df7e5064",
+      "size": 69515,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-cdp-nfc-overlay.dtbo",
+      "git_blob": "a58d1e2faca2172204721bff972325d54a3119e1",
+      "size": 65755,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-cdp-overlay.dtbo",
+      "git_blob": "bfec9a2df02ce6a069712bd15290cf54b2195853",
+      "size": 65743,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-cdp-wsa883x-overlay.dtbo",
+      "git_blob": "699c183e50798f62b3af13c43934c3c3b41b96cc",
+      "size": 65751,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-mtp-nfc-overlay.dtbo",
+      "git_blob": "73e90080528ba702a6df4e498c46e8e0aaa1b6de",
+      "size": 66942,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-mtp-overlay.dtbo",
+      "git_blob": "06ae0cd1c2b5a90947613be155133fb2adc098e8",
+      "size": 66968,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-pinn-cdp-overlay.dtbo",
+      "git_blob": "cb019a8224bce5889730c0f5fc5fbbdd2da380fe",
+      "size": 71869,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-pinn-mtp-overlay.dtbo",
+      "git_blob": "bac78ad7d8099a69807a8a776b8272bfd6a41dca",
+      "size": 73006,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-qcm.dtb",
+      "git_blob": "6d9fb1a4ec27df57291dab5354774437bc29968b",
+      "size": 430096,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-qrd-overlay.dtbo",
+      "git_blob": "7e692841f9a431da663cafc35b54c1bbc8930e4b",
+      "size": 67285,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-rcm-overlay.dtbo",
+      "git_blob": "2a9fc968f2c64d821bb346f7767174bf06799302",
+      "size": 67741,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-rumi-overlay.dtbo",
+      "git_blob": "28cd130b1ad6a83479c8be9d4b7bc23ccaafaa9e",
+      "size": 46532,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-sg-hhg-overlay.dtbo",
+      "git_blob": "3a4d6a356852f53c41f4ac21590d3acaf1f63870",
+      "size": 76248,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-sg.dtb",
+      "git_blob": "f90f11dafb65ac5941ac0477ac560b4b1156cda9",
+      "size": 429952,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama-v2.dtb",
+      "git_blob": "1065a83c3652083a7228b1e5118460df5c07ccb8",
+      "size": 429952,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalama.dtb",
+      "git_blob": "60aef25986444db4eed348fb6e40356e749c3d7c",
+      "size": 429920,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalamap-aim300-overlay.dtbo",
+      "git_blob": "d09bf29c03b29d35f137a3bb07ecd7d9ddbf4c0e",
+      "size": 73268,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalamap-hdk-overlay.dtbo",
+      "git_blob": "543a4fdd26bf302b2c6c94d71ad32622b09f141a",
+      "size": 67659,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalamap-qcs.dtb",
+      "git_blob": "709c001ce3c7722ebc43e87efec6963275bbaaaf",
+      "size": 432173,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalamap-rb5-gen2-overlay.dtbo",
+      "git_blob": "023018ca7922de35843e111f2bbe2a69daea8c16",
+      "size": 82820,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalamap-sg-hhg-overlay.dtbo",
+      "git_blob": "752477504b5bfc624942bb7af44e69ed7b23e277",
+      "size": 75499,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalamap-sg.dtb",
+      "git_blob": "b3f9ab182cf1cbea20a18dfdf257455d9f1bb840",
+      "size": 429956,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalamap-v2.dtb",
+      "git_blob": "a6cae27ce47d3c549cf161df1eb3caaa49c69536",
+      "size": 429956,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/kalamap.dtb",
+      "git_blob": "09cdd3c64b266ee11fda2a21d777b593aad4105d",
+      "size": 429924,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/nuwa-sm8550-overlay.dtbo",
+      "git_blob": "7d30abfa507b233bef05a919f6194d598f36dc69",
+      "size": 82779,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/sheng-sm8550-overlay.dtbo",
+      "git_blob": "bb834f0c7b6b9602bb5646295deafcad0d47e928",
+      "size": 226603,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/socrates-sm8550-overlay.dtbo",
+      "git_blob": "0b2f88036460e95ba73af22d199c9fca2b9692ea",
+      "size": 80312,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/vermeer-sm8550-overlay.dtbo",
+      "git_blob": "92dd51bb13dbfdad9f6ba2b7c558731430e76200",
+      "size": 79096,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "kp-dtbs/wangshu-sm8550-overlay.dtbo",
+      "git_blob": "84aa7ab1b55e66d4e5ac721d886e16c62c39ac84",
+      "size": 69054,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "llcc-qcom.ko",
+      "git_blob": "b14cb95dc1d2c5c1b501c2d2bba9767486222008",
+      "size": 376504,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "mdt_loader.ko",
+      "git_blob": "5e514a4379c62b7aa1a2330beefc16f098a50422",
+      "size": 292080,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "mem-hooks.ko",
+      "git_blob": "e8b4464ba594a624dfcb312cdfcb4293fc61fdf9",
+      "size": 339496,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "mem-offline.ko",
+      "git_blob": "87fcf23d97e3f830c11da2a959fd987261769c1f",
+      "size": 556728,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "mem_buf.ko",
+      "git_blob": "1b120bae245717a216804d6dd611827c7895aa10",
+      "size": 624200,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "mem_buf_dev.ko",
+      "git_blob": "833e99ef72ffb2e0039763c16d534918387056c6",
+      "size": 1078256,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "mem_buf_msgq.ko",
+      "git_blob": "66743f64170ae753b6a001217d70000835b5b404",
+      "size": 303928,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "memory_dump_v2.ko",
+      "git_blob": "c726bc9e5612023a97d60ffe953a0af3b156f57e",
+      "size": 357008,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "minidump.ko",
+      "git_blob": "93076da1afa4e4b813d3a28dd0b7ba9a6ba4dc31",
+      "size": 1456128,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "msm_dma_iommu_mapping.ko",
+      "git_blob": "aa1146560cf0f765a1afa8380d2adfc7528440f5",
+      "size": 343672,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "msm_qmp.ko",
+      "git_blob": "3e81f065f8ea523d20bd4aca16749fe4fa56ad8c",
+      "size": 473944,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "nvme-core.ko",
+      "git_blob": "abfdc59453067612b2f9dfb6645d0ed18c9ac045",
+      "size": 1466512,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "nvme.ko",
+      "git_blob": "09e473b60c2e48cf007b5be4186c336bf6e18c9e",
+      "size": 771432,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "nvmem_qcom-spmi-sdam.ko",
+      "git_blob": "ecd4db8eccd2496c2a44cab5ce8f0eb4ade02984",
+      "size": 267016,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "phy-qcom-ufs-qmp-v4-crow.ko",
+      "git_blob": "45f9c9e5605766a6ddba2ffd8a07b2bc1a30df40",
+      "size": 368480,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "phy-qcom-ufs-qmp-v4-kalama.ko",
+      "git_blob": "daeb084d34301c8025431e7395882d7ee8d1caf4",
+      "size": 369400,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "phy-qcom-ufs-qrbtc-sdm845.ko",
+      "git_blob": "eb09f2e6cd21c8c2827967e8d5f1704a5c3812ea",
+      "size": 356408,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "phy-qcom-ufs.ko",
+      "git_blob": "6dd26fc3b74ca37295370c3a9f46d75d818403c6",
+      "size": 443416,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "pinctrl-crow.ko",
+      "git_blob": "17f66926bb28cd24ad741e1c1ffa580edcbc20b4",
+      "size": 444840,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "pinctrl-kalama.ko",
+      "git_blob": "41d6e439b4e4954913f96aae3cd40ae8a658bf13",
+      "size": 481560,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "pinctrl-msm.ko",
+      "git_blob": "b2b2ae404002a0162a5ccf0f0b62a8fc0e838b8c",
+      "size": 626168,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "pmu_scmi.ko",
+      "git_blob": "c131bb9cd68f74930d294f19d58e99c2d0afe76c",
+      "size": 249600,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "pmu_vendor.ko",
+      "git_blob": "912ac5761f2e8e806797a6db623f8fb221a191c1",
+      "size": 261552,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "proxy-consumer.ko",
+      "git_blob": "f61e59d82bbcb792558bd12adf4a6179094d8678",
+      "size": 358072,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom-cpufreq-hw.ko",
+      "git_blob": "93c3f94a3ee0cc67b108390ad056c61a1c9ab723",
+      "size": 471592,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom-dcvs.ko",
+      "git_blob": "15f441ed55bea75e8f174732df66e6deeda64c52",
+      "size": 1166904,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom-dload-mode.ko",
+      "git_blob": "9b4ddaa1adb2a2b7232e9764bf018cb7030ecd86",
+      "size": 297312,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom-pdc.ko",
+      "git_blob": "3148689576e1774c45f9357e10cd3c8e2b8d18b7",
+      "size": 409488,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom-pmu-lib.ko",
+      "git_blob": "cc736356265c89113bd8251631f8ae3ce9e29fef",
+      "size": 488184,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom-reboot-reason.ko",
+      "git_blob": "0accad2f63ea1d954a6b1a501c5e8abbe8cb48ba",
+      "size": 259344,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom-scm.ko",
+      "git_blob": "dcbb50646f09c6b2f03edddd44e5b24f1fb4ca81",
+      "size": 1148488,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom-spmi-pmic.ko",
+      "git_blob": "ec9db6dc6a244f6ea190862d87008cd79b6db499",
+      "size": 273320,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom_aoss.ko",
+      "git_blob": "21e1638ff2ff1166de00188d5012a2455f874f6e",
+      "size": 448088,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom_cpu_vendor_hooks.ko",
+      "git_blob": "532fb587f38c3a2150c846d6da2d80f2c44442c0",
+      "size": 291336,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom_dma_heaps.ko",
+      "git_blob": "068300928f0dacebca651ad8457149a88b394e4f",
+      "size": 1866504,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom_hwspinlock.ko",
+      "git_blob": "baf2b963aa7c6efc64d9dc9c66caa4e776b868ec",
+      "size": 271152,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom_iommu_util.ko",
+      "git_blob": "7c1656356f9baf5eb5e1161e0d3b771d15071d70",
+      "size": 1803544,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom_ipc_logging.ko",
+      "git_blob": "c2983ae6ce52cff3ad989ecf45e6ca4f67922a4d",
+      "size": 515864,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom_ipcc.ko",
+      "git_blob": "49cf59bb570ba974ff5625864880db2dbac99e35",
+      "size": 388112,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom_llcc_pmu.ko",
+      "git_blob": "5690b4ffa28030ebe281161044e1808c4e1b0cfe",
+      "size": 329048,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom_logbuf_vh.ko",
+      "git_blob": "03b1807fbff9d7506b6de932a75d765c9c91540c",
+      "size": 409744,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom_rimps.ko",
+      "git_blob": "3f1763e79cb0d78a1d235096936c34e1e82bb38f",
+      "size": 286752,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom_rpmh.ko",
+      "git_blob": "86906dc2552ea7f2656b6f9324f6378ef9e4bfd9",
+      "size": 1139000,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom_tsens.ko",
+      "git_blob": "26f2e901258b0b09485744da3519769ed2cf84ac",
+      "size": 856952,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qcom_wdt_core.ko",
+      "git_blob": "1638ba4e4539c3c36c7f7b96c463fff46edf4b85",
+      "size": 446184,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qnoc-crow.ko",
+      "git_blob": "ad484a5688a94b359ab17881fdceed19fcc62037",
+      "size": 459200,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qnoc-kalama.ko",
+      "git_blob": "3796574e0b7ce0f90d320febdd4c584ace609812",
+      "size": 658072,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qnoc-qos.ko",
+      "git_blob": "7f202ae714718d8321e894a3e60f02cf9ca16059",
+      "size": 142736,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qrtr.ko",
+      "git_blob": "032920416fbf5c2405fbc941c221f04fe3bb2931",
+      "size": 1320216,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "qti-regmap-debugfs.ko",
+      "git_blob": "9af8d375139c7aea3a4df3e19f5b1c216fb390dd",
+      "size": 331704,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "regmap-spmi.ko",
+      "git_blob": "ccd78287e5f72bc170101a631384f535954694bc",
+      "size": 278904,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "rpmh-regulator.ko",
+      "git_blob": "dc8d7fdcfe9e917829c50a6862e70f6e27fbb488",
+      "size": 468056,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "rtc-pm8xxx.ko",
+      "git_blob": "e50256ed1e1f3c67f76d213c5d1b8c7aa0968453",
+      "size": 388464,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "sched-walt.ko",
+      "git_blob": "591bd3940322af078fc5645b620c9f05bd884c5e",
+      "size": 7393440,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "sdhci-msm.ko",
+      "git_blob": "9aabdf2286b2a2955042a3bcdcc5b484be6741b4",
+      "size": 847368,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "secure_buffer.ko",
+      "git_blob": "04533b7f8f793930e4683eaf5904496e8cda452d",
+      "size": 476704,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "smem.ko",
+      "git_blob": "0f8333c0e7cfadce394270f64be423842acacfcb",
+      "size": 324960,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "socinfo.ko",
+      "git_blob": "544d5b63e035d2e63228b74776f6d85948159c3e",
+      "size": 559984,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "spmi-pmic-arb.ko",
+      "git_blob": "99300fc7cbeffae06f366f4739db8fec39db43b0",
+      "size": 469032,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "stub-regulator.ko",
+      "git_blob": "6579e7cb9f3bb31e1971b5f98ebbb65e0ff4302a",
+      "size": 358784,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "system_dlkm/lib/modules/5.15.178-android13-8-gb00609b259a5/kernel/drivers/block/zram/zram.ko",
+      "git_blob": "eeb919cb0040c53cafb5e213511614426b7440e7",
+      "size": 74777,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "system_dlkm/lib/modules/5.15.178-android13-8-gb00609b259a5/kernel/mm/zsmalloc.ko",
+      "git_blob": "aee8d3709b65688a2272db335ce1885765804da8",
+      "size": 83377,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "system_dlkm/lib/modules/5.15.178-android13-8-gb00609b259a5/modules.alias.bin",
+      "git_blob": "7075435f6268c4d815aec093d61e26647666ba76",
+      "size": 12,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "system_dlkm/lib/modules/5.15.178-android13-8-gb00609b259a5/modules.builtin.alias.bin",
+      "git_blob": "7075435f6268c4d815aec093d61e26647666ba76",
+      "size": 12,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "system_dlkm/lib/modules/5.15.178-android13-8-gb00609b259a5/modules.builtin.bin",
+      "git_blob": "71e28919fe89e6ca7cd995d46687e677eaa1ff8e",
+      "size": 27472,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "system_dlkm/lib/modules/5.15.178-android13-8-gb00609b259a5/modules.dep.bin",
+      "git_blob": "f82c30726cc8301ab9b739c4ac9e76f753e11756",
+      "size": 134,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "system_dlkm/lib/modules/5.15.178-android13-8-gb00609b259a5/modules.symbols.bin",
+      "git_blob": "5c8c27c393f8ba38f4d1e7f6c096e3c83d984021",
+      "size": 414,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "tcsrcc-kalama.ko",
+      "git_blob": "4a4a0c3b0953284afbcd340ae042404417d6ebf3",
+      "size": 345824,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "thermal_minidump.ko",
+      "git_blob": "9233f80000ee7fa7b985ca1a95926a385f805690",
+      "size": 146136,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "thermal_pause.ko",
+      "git_blob": "ca5d9ca5d954155a8c4b3a2945d69db33ef35e47",
+      "size": 394272,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "tmecom-intf.ko",
+      "git_blob": "62b5468876a01934f68ca865596848fcf7cc6549",
+      "size": 348624,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "ufs_qcom.ko",
+      "git_blob": "15359b99b1597c91cd9df78fa8e73d0eafbc3a74",
+      "size": 1628592,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "ufshcd-crypto-qti.ko",
+      "git_blob": "fefe6149b6fa9638026c0ae305954dbe16a9c75e",
+      "size": 413488,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/adsp_loader_dlkm.ko",
+      "git_blob": "ccff0ca841b6284d89f88f395806c6cda2c10b97",
+      "size": 23024,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/adsp_sleepmon.ko",
+      "git_blob": "95f0046dc79c734b20717271709bda12a53317b8",
+      "size": 74272,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/altmode-glink.ko",
+      "git_blob": "32aa35670d71ad4741d1ee3bdab83387419e813e",
+      "size": 35576,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/at803x.ko",
+      "git_blob": "ec5abc476ea04d9134005cf30c542e99c1232a4d",
+      "size": 48544,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/audio_pkt_dlkm.ko",
+      "git_blob": "cf8abd1f4ee6756982bda443643beb249fc0489e",
+      "size": 47536,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/audio_prm_dlkm.ko",
+      "git_blob": "bb6d89629c5c5ff4343b546f0e9acd51c553ee7d",
+      "size": 32024,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/audpkt_ion_dlkm.ko",
+      "git_blob": "1c0ba0833820cc7750541dd185873e6226a45c30",
+      "size": 37664,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/aw882xx_dlkm.ko",
+      "git_blob": "8f44dad262972763632f840cd97cc7249e4ff8f8",
+      "size": 419448,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/bam_dma.ko",
+      "git_blob": "858f2e0db8ac5696be1ab71826774ac01eacd192",
+      "size": 68720,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/bcl_soc.ko",
+      "git_blob": "a54d95e41bcc2169445764768787de721a4c57aa",
+      "size": 22032,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/block2mtd.ko",
+      "git_blob": "520a8a8c88472fc0ce826fcac36cf3a66505d4fd",
+      "size": 28648,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/boot_stats.ko",
+      "git_blob": "55b7ce93baf9169fe83a642a0f35c2129e729cad",
+      "size": 14536,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/bt_fm_slim.ko",
+      "git_blob": "c537aed2575e0c61bf95622832b590b9d4cdbabe",
+      "size": 54136,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/btpower.ko",
+      "git_blob": "d3fa08c6f5a340588e1b623d02252b361270780c",
+      "size": 68312,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/camcc-crow.ko",
+      "git_blob": "db8034d39ea4b34e6ac44b5f4f98a3d621944d6b",
+      "size": 139992,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/camera.ko",
+      "git_blob": "73a29e910fe2d4b82fd32b139a915401d3a960f3",
+      "size": 7216576,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/cameralog.ko",
+      "git_blob": "9d699bc2a9c39728689210c7f59ae6df49228648",
+      "size": 27000,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/cdsp-loader.ko",
+      "git_blob": "2b406d3dc84a6d9a631b2d481d009f46667647a3",
+      "size": 18528,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/cdsprm.ko",
+      "git_blob": "b18da29f8167d519f31ff1e373cbd54ec2d15548",
+      "size": 75704,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/cfg80211.ko",
+      "git_blob": "3ea7b56045fcbbf7254cd87f6f02c6c16962b8ef",
+      "size": 2355944,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/charger-ulog-glink.ko",
+      "git_blob": "d2af71917c3369f9bd26d4f7faf0a48bbef32363",
+      "size": 30816,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/chipreg.ko",
+      "git_blob": "150837aab89997a405bd90dadef3a1fc07f4e298",
+      "size": 16232,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/cnss2.ko",
+      "git_blob": "9de1c7f626ad8e7ecba01bb2364df81870a8a764",
+      "size": 1189864,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/cnss_nl.ko",
+      "git_blob": "a018dcaf6dc7d571132dbf6b5f28dedf70f1a7f8",
+      "size": 17872,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/cnss_plat_ipc_qmi_svc.ko",
+      "git_blob": "df44ed8776b0459112294b479d277772185f8d99",
+      "size": 69272,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/cnss_prealloc.ko",
+      "git_blob": "534dcdc34ef5a99a766742af4a76ee25fd326f89",
+      "size": 25144,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/cnss_utils.ko",
+      "git_blob": "9cc6335d0a6e56df61808476b2dc9863c63b1a94",
+      "size": 38032,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/core_hang_detect.ko",
+      "git_blob": "42f1a3b01d6e65437acc4c3fbd2f9a9553925edb",
+      "size": 26000,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/coresight-csr.ko",
+      "git_blob": "658f4cde1fbd887af27ad2463c395bc36fccbb8c",
+      "size": 46952,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/coresight-cti.ko",
+      "git_blob": "75cd0d5290f0ddfc4154c4b0f5235a9e3140e009",
+      "size": 115584,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/coresight-dummy.ko",
+      "git_blob": "7960e062729cde2a505c0259ab61c0779d9515e9",
+      "size": 21864,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/coresight-funnel.ko",
+      "git_blob": "26e582bc18750fc853b80f6872f11f5c46b11240",
+      "size": 33736,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/coresight-hwevent.ko",
+      "git_blob": "78439fc6936006a0c8cb13af10cae9c3b9e547de",
+      "size": 24456,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/coresight-remote-etm.ko",
+      "git_blob": "901254ae0d80b432cd81f50d93e5830861ae7eb1",
+      "size": 28392,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/coresight-replicator.ko",
+      "git_blob": "0842b4b7ecea8558b0c0568eeb181bf5733c8913",
+      "size": 34112,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/coresight-stm.ko",
+      "git_blob": "2a9459817ca71dcaf35f7c03365ba1e430b14017",
+      "size": 59000,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/coresight-tgu.ko",
+      "git_blob": "88c4101c8a7e447fdfbbd54ad27f860c0e32e913",
+      "size": 25672,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/coresight-tmc.ko",
+      "git_blob": "5adfef996cfdf314f4a83a7c78ef52b3a6e83146",
+      "size": 190400,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/coresight-tpda.ko",
+      "git_blob": "4fa9c658b019444345aafb8e7023c607a01fc47e",
+      "size": 36760,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/coresight-tpdm.ko",
+      "git_blob": "9e63f5713063384b82982d20f647bbef16b626cb",
+      "size": 144312,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/coresight.ko",
+      "git_blob": "ca1df538cb4c0a45bfd20afd0abcb7239769591b",
+      "size": 158720,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/cpu_voltage_cooling.ko",
+      "git_blob": "a85ceae743157c0a8788f63825d0c37f76190c46",
+      "size": 25184,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/cpufreq_stats_scmi.ko",
+      "git_blob": "ad1926981f5011808939c16776805925603b6e78",
+      "size": 22280,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/cpufreq_stats_vendor.ko",
+      "git_blob": "47065bcf167c2bea057ed9f155b510d4bc086a71",
+      "size": 15352,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/cs35l41_dlkm.ko",
+      "git_blob": "ec69779e615fae9bc7156aef7b98439706f74ca7",
+      "size": 769216,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/ddr_cdev.ko",
+      "git_blob": "63b506c567979ed95c3831acb334ab3e52250390",
+      "size": 16344,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/debugcc-crow.ko",
+      "git_blob": "cbe44b5b5c4e8dfefaf935a4ede0b28540c0ab9f",
+      "size": 56368,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/debugcc-kalama.ko",
+      "git_blob": "43510ca2a14e21d4fee86d803d956effc9113fcd",
+      "size": 46768,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/dmesg_dumper.ko",
+      "git_blob": "017daa702e386ec9ee16d25fa579d7c128e1f7ce",
+      "size": 31464,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/dwc3-msm.ko",
+      "git_blob": "3870e42d670954bc5728491519533b304e66c112",
+      "size": 231256,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/ehset.ko",
+      "git_blob": "c0271ec326116e403801257ed3a77a260e8c2ace",
+      "size": 14176,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/ep_pcie_drv.ko",
+      "git_blob": "a000c8e3c943a88864216988b73ac06308d1c5dc",
+      "size": 302008,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/eud.ko",
+      "git_blob": "e44e30ff67849b63ac3b1f73590610e77eecad0b",
+      "size": 37632,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/extcon-ktm5030.ko",
+      "git_blob": "eae8df744519322fa6c5aef9f62b1f3fef023964",
+      "size": 34984,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/extcon-lt8711uxe2.ko",
+      "git_blob": "87ce4279d8fce26551cb06cb76cbb1fd00567132",
+      "size": 58512,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/f_fs_ipc_log.ko",
+      "git_blob": "6fe058ed8d59ef38df5e3a2495ee5ca91ac2284a",
+      "size": 93152,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/frpc-adsprpc.ko",
+      "git_blob": "57281d15924f1c7dad84c642cee346975fab0fd6",
+      "size": 745936,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/fsa4480-i2c.ko",
+      "git_blob": "8ddd58754828ac28b4d40d20d1bec1b178cb6a75",
+      "size": 26568,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/fts_touch_spi.ko",
+      "git_blob": "8e7b2276e7693fd570f67be34cc98ef13802eba5",
+      "size": 614056,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/gh_irq_lend.ko",
+      "git_blob": "89796c3937cd5c345e67641c566fd8e772d372d1",
+      "size": 29216,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/gh_mem_notifier.ko",
+      "git_blob": "fff560f0fb74f4c9cf3eda6221b5ec8bb3307610",
+      "size": 16568,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/gh_tlmm_vm_mem_access.ko",
+      "git_blob": "2eb4b37e1156298f33d454474e9595de0ee04fe2",
+      "size": 24928,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/glink_pkt.ko",
+      "git_blob": "7e28534759e99b14f3e32052ab800a603a639d62",
+      "size": 85584,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/glink_probe.ko",
+      "git_blob": "e407db4109d1f9d52cac945a206f5133843c65d4",
+      "size": 25232,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/goodix_fod.ko",
+      "git_blob": "0fe73906eb1d3f33dd0e8206c6138e4971e12d18",
+      "size": 56656,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/gpr_dlkm.ko",
+      "git_blob": "7d6331d81ca070aa6541612480e9622ddb173017",
+      "size": 45984,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/gpucc-crow.ko",
+      "git_blob": "894a908778adb19ba3e5e401e3ae21d6a6fe5233",
+      "size": 43304,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/gpucc-kalama.ko",
+      "git_blob": "58aeed3309a8d8607b07bab72b4db1e4ef7d465d",
+      "size": 44248,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/gsim.ko",
+      "git_blob": "66f8c1c7fa257685ebe9b1fec57ed659c8317fd1",
+      "size": 595912,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/hdcp_qseecom_dlkm.ko",
+      "git_blob": "ad4101329ee6392a7ad0de43b0dc0731ec9ca0d6",
+      "size": 65936,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/hdmi_dlkm.ko",
+      "git_blob": "e9bc5d91df0bb878fe401c57c3a47db80d2d35b9",
+      "size": 48144,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/hdmi_input_mux.ko",
+      "git_blob": "d534cb14c0390aefb46e819b1740354fc48e9f3c",
+      "size": 25856,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/heap_mem_ext_v01.ko",
+      "git_blob": "0bcdb567a9db0242443dcd3a10f0e797e06ced97",
+      "size": 13824,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/hung_task_enh.ko",
+      "git_blob": "ff590a14406e18ddf82d70209f25eb17eb841706",
+      "size": 20552,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/hvc_gunyah.ko",
+      "git_blob": "5c388718265a3306392d61760002fb143cfe0672",
+      "size": 22448,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/hwid.ko",
+      "git_blob": "6d18406005751fd17f3f8387b0abb90c4aeaf4d5",
+      "size": 16000,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/hwmon.ko",
+      "git_blob": "677aea5e4503791c9db630ff8f8de7c782af853f",
+      "size": 71232,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/i2c-msm-geni.ko",
+      "git_blob": "bf44015414c4949147427dd3ab115b259e86b018",
+      "size": 127192,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/i3c-master-msm-geni.ko",
+      "git_blob": "3a4ce34131f16536523307bba3421a774bf9efd8",
+      "size": 118288,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/icc-test.ko",
+      "git_blob": "5de8853d500f0512fc59a051001c1f9635328c3c",
+      "size": 15768,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/industrialio-buffer-cb.ko",
+      "git_blob": "dc0a798d8f4689a9602f67838262e5cdf5e073ee",
+      "size": 19304,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/ipa_clientsm.ko",
+      "git_blob": "767ec379dd61072952ec9fd4c82745d8ab631406",
+      "size": 853936,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/ipa_fmwk.ko",
+      "git_blob": "eced47d6b2d4526504ab57c07f6607cc9c1a7d25",
+      "size": 314648,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/ipam.ko",
+      "git_blob": "17be68a3d9146b7851c19ce2568f82fb0622f33a",
+      "size": 5881352,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/ipanetm.ko",
+      "git_blob": "5a21de1952db47dd228a38c9f46f0396972b3a15",
+      "size": 12208,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/ir-spi.ko",
+      "git_blob": "df83aeebb7700522d4b918c2e6e8678d16348769",
+      "size": 16664,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/kunit.ko",
+      "git_blob": "597b73b4153bf6acbbe21db1b910ff954036e8cc",
+      "size": 76560,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/leds-gpio.ko",
+      "git_blob": "8b8b2cc75d8cbd0c6303f07dc850141fc5d01ed3",
+      "size": 20160,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/leds-qpnp-vibrator-ldo.ko",
+      "git_blob": "d5dd95110251a4f634efab9f86518d60d4b0c52a",
+      "size": 26312,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/leds-qti-flash.ko",
+      "git_blob": "7fa91b33952062cca9f3751a6ab0f8181883ab46",
+      "size": 70520,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/leds-qti-tri-led.ko",
+      "git_blob": "260ef4ba4f43dc0f0bd6ce8bc45484198c58abf2",
+      "size": 25640,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/llcc_perfmon.ko",
+      "git_blob": "5ae0878b5eeb15c17750d781ef627c6f8b3a324b",
+      "size": 55432,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/lpass_cdc_dlkm.ko",
+      "git_blob": "ed29f6907167d0b7a8e5bdbdc4caab4f3ac7e29e",
+      "size": 136280,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/lpass_cdc_rx_macro_dlkm.ko",
+      "git_blob": "91584da9025b638d8f0a7bfc575e10fef099e689",
+      "size": 244032,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/lpass_cdc_tx_macro_dlkm.ko",
+      "git_blob": "f61c2b5086ca5efa4c39710b6764dd2cc9420c73",
+      "size": 152048,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/lpass_cdc_va_macro_dlkm.ko",
+      "git_blob": "7132e246e9218da9f6f0a41265899bb03fbbc7c3",
+      "size": 135728,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/lpass_cdc_wsa2_macro_dlkm.ko",
+      "git_blob": "76b59f2f05d6b8e6e365899ff9643ab21a9ed3f6",
+      "size": 225056,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/lpass_cdc_wsa_macro_dlkm.ko",
+      "git_blob": "1fcb9e713c5ee64a4338ab7f1a7e93f39127045c",
+      "size": 224960,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/lt9611uxc.ko",
+      "git_blob": "eb73a30703e704bf74b0b827af052b41ecec632b",
+      "size": 83856,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mac80211.ko",
+      "git_blob": "70cbe50ba2619ba9b71052d316260b4887728ffe",
+      "size": 2155072,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/machine_dlkm.ko",
+      "git_blob": "8a90a79a62707e8e6495af735e4dcbb84e009c19",
+      "size": 175736,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/max31760_fan.ko",
+      "git_blob": "b0cca0bf29c88afae5e4c2bb1be8a2c5f652bd01",
+      "size": 29952,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mbhc_dlkm.ko",
+      "git_blob": "3223d6e4d1ca2c66c23391798c6152e9d3c854ed",
+      "size": 134528,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mcp25xxfd.ko",
+      "git_blob": "4984d1e7156f832326f68005003456174042e09b",
+      "size": 81168,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/memlat.ko",
+      "git_blob": "cf1bff1ec3b8a7a13309f14d7f9b7024bddda536",
+      "size": 106136,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/memlat_scmi.ko",
+      "git_blob": "86b28e1fcb5794112dc44225754d2b0ba8491c89",
+      "size": 12000,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/memlat_vendor.ko",
+      "git_blob": "646b3845e69e01cf61b0a0fa8202be5fe1bbbd9a",
+      "size": 34040,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mhi.ko",
+      "git_blob": "4d837198a182048a6ceef312aaa35f5f35efebf0",
+      "size": 283848,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mhi_cntrl_qcom.ko",
+      "git_blob": "856411dce60aadcd0647e0c61f5e20cc733c71ab",
+      "size": 95464,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mhi_dev_drv.ko",
+      "git_blob": "0a71cd0dfebea78275f6ab842f37ae9c9b190061",
+      "size": 1115728,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mhi_dev_dtr.ko",
+      "git_blob": "dcc8f20cf76ce078d655a6bcc0afd6570ca67988",
+      "size": 28296,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mhi_dev_net.ko",
+      "git_blob": "838f0ec2cd99c0cc5d4d5e857c3460cdd4f379a1",
+      "size": 78432,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mhi_dev_netdev.ko",
+      "git_blob": "99dc3189c6e264e773b3db94f969b757c5ddabba",
+      "size": 66784,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mhi_dev_satellite.ko",
+      "git_blob": "9cbcb8424ef382d731f15197b4e91857026687a2",
+      "size": 48944,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mhi_dev_uci.ko",
+      "git_blob": "232716731eef5097f52a04e25a9facfb39c5c6b1",
+      "size": 52152,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mi_thermal_interface.ko",
+      "git_blob": "99ad21043570939ec1a7abc7abb0bd23dd8fbc64",
+      "size": 54552,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/microdump_collector.ko",
+      "git_blob": "9d5bac80d2f6f15277b98959acf2fac25d0e91cd",
+      "size": 17232,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm-eva.ko",
+      "git_blob": "fdaf6fd66716683016706e8aa7f29475f968bc50",
+      "size": 980192,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm-mmrm.ko",
+      "git_blob": "1ffdf19737941f8042852bfa7a14b5529f63e1fc",
+      "size": 105080,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm_drm.ko",
+      "git_blob": "9744d2488aa7c2254e8ea01b26ef1cd8add23096",
+      "size": 6289648,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm_ext_display.ko",
+      "git_blob": "bc1f19c24d9da47efc71e7c8684366cb93911fd9",
+      "size": 29224,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm_geni_serial.ko",
+      "git_blob": "214f153270e8530d53fe26c2f2a4fd00c15996f7",
+      "size": 217400,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm_gpi.ko",
+      "git_blob": "1c3e5b76630121ab9b378e8d921ec9602efe2154",
+      "size": 131496,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm_hw_fence.ko",
+      "git_blob": "cc5a7be84c51b5017bf865f10aa8b13275c95f69",
+      "size": 249864,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm_kgsl.ko",
+      "git_blob": "c5b16d9afc89fdbe973b28ac6458f47c1fc58c3a",
+      "size": 3107976,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm_lmh_dcvs.ko",
+      "git_blob": "ab1a5cc6909636c810ebb0aabc31c641692e83b5",
+      "size": 27176,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm_memshare.ko",
+      "git_blob": "69d0a6b28a0fad68deb710929e4766918907db2f",
+      "size": 48040,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm_performance.ko",
+      "git_blob": "3ad80193321d520861a284231133dac95c102971",
+      "size": 77464,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm_sharedmem.ko",
+      "git_blob": "a42a4e307b4fec22844f0c850074167f68ccf2ed",
+      "size": 18552,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm_show_epoch.ko",
+      "git_blob": "b9b2f675828e6d60f13d7160b4e83f0db7181ebd",
+      "size": 11488,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm_show_resume_irq.ko",
+      "git_blob": "d2ba8837a5fced0f1be2b98ad28f7c970095bc2e",
+      "size": 22480,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm_sysstats.ko",
+      "git_blob": "5234c0e39c2a41938cbb1ca4157d68c6d400ef2e",
+      "size": 46320,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/msm_video.ko",
+      "git_blob": "8134ec7a63a25826afaa1788076a317cc5191be9",
+      "size": 1349944,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mtd.ko",
+      "git_blob": "3e178e22cdfc7820043956281a677d6f3b036075",
+      "size": 185056,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mtd_blkdevs.ko",
+      "git_blob": "43747bbbc4e176700f1424a862b5332f3e4121b0",
+      "size": 36256,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mtdblock.ko",
+      "git_blob": "91abd2e582d5127554b97d8283ed93e927bd964d",
+      "size": 20168,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/mtdoops.ko",
+      "git_blob": "bba61b8dacb722fc01cf157cff7dba143b49f644",
+      "size": 39672,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/nb7vpq904m.ko",
+      "git_blob": "4bafad76410715d8ef8e4e2f5990cd0659cf97a4",
+      "size": 54896,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/nvmem_qfprom.ko",
+      "git_blob": "e5f1ee5801885fbe0cd04e6072361014253ee1b8",
+      "size": 27112,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/nxp-nci.ko",
+      "git_blob": "b9f27f18d4d001391994a945e4b93e26da29dede",
+      "size": 91312,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/ofpart.ko",
+      "git_blob": "5f19815c78b8dbb086a8a3b10c809f2f62573cb5",
+      "size": 19392,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/panel_event_notifier.ko",
+      "git_blob": "1ce5ed12bfdd3a3529b7eddc0fc52f017636438d",
+      "size": 17040,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/pci-msm-drv.ko",
+      "git_blob": "840682291476ebe68f78b2a4481cf21e4f212741",
+      "size": 532520,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/pdr_interface.ko",
+      "git_blob": "372f9f3e5d02de0b7c9be99b1650eae4b04c4443",
+      "size": 37736,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/phy-generic.ko",
+      "git_blob": "703de6c74bf78983f41450ad571ea20e82421dbf",
+      "size": 25392,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/phy-msm-m31-eusb2.ko",
+      "git_blob": "13dd582de977c63848f7a2f14326ce09c845fdac",
+      "size": 35344,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/phy-msm-snps-eusb2.ko",
+      "git_blob": "772d4fd524145c60dcac092550e6153bfd8a1337",
+      "size": 53264,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/phy-msm-ssusb-qmp.ko",
+      "git_blob": "b05389bfcae55c18e0d85929d14bdcfcabc33b10",
+      "size": 36432,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/phy-qcom-emu.ko",
+      "git_blob": "1b713767d35f3c30b09a42602ea12d3f4d3858a4",
+      "size": 17688,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/phy-qcom-ufs-qmp-v4-khaje.ko",
+      "git_blob": "b2a9fc65c53d535df64b7ecc1b24d0282749ce40",
+      "size": 26136,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/phy-qcom-ufs-qmp-v4-kona.ko",
+      "git_blob": "b500e429086a8632e8fec6cae0fd402432685e49",
+      "size": 26864,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/phy-qcom-ufs-qmp-v4-lahaina.ko",
+      "git_blob": "33a89b18adeb3ac77a4edc19cda18482cd53660c",
+      "size": 26840,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/phy-qcom-ufs-qmp-v4-waipio.ko",
+      "git_blob": "5717d2cbb2cac42e3866020a5887df801155c7d8",
+      "size": 26864,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/phy-qcom-ufs-qmp-v4.ko",
+      "git_blob": "f3b9e358960982a18e3a3f5defb2a2faa7353f4c",
+      "size": 27552,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/pinctrl-spmi-gpio.ko",
+      "git_blob": "b9fe65c6284c3d7ebf88210aa7d12eb3ce9f3ba9",
+      "size": 64736,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/pinctrl-spmi-mpp.ko",
+      "git_blob": "926fce21b2ae6c1d63338afd20e246460b20da17",
+      "size": 40408,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/pinctrl_lpi_dlkm.ko",
+      "git_blob": "b2fa327fc2610461f52750dddf8535636a39dd3a",
+      "size": 47464,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/plh_scmi.ko",
+      "git_blob": "9f92d66a03b4cabacc9fcfff48fe831a27bfa7fb",
+      "size": 13568,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/plh_vendor.ko",
+      "git_blob": "8b763777615eb3bd41d84a766e7bc7a5b6e3d227",
+      "size": 17824,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/pm8941-pwrkey.ko",
+      "git_blob": "881591e9b80becc55479ca5d34b442bf1e3aa57e",
+      "size": 31576,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/pmic-glink-debug.ko",
+      "git_blob": "6d121da172ce7834cd1c31baf79e22352fccef36",
+      "size": 25944,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/pmic-pon-log.ko",
+      "git_blob": "b3f9746147a386ceeb593c71029bd8aba362947b",
+      "size": 28376,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/pmic_glink.ko",
+      "git_blob": "9776a4da72874700493b375ac5180565afdb7765",
+      "size": 43856,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/policy_engine.ko",
+      "git_blob": "90974747ba1ae39d8568cc8a358d83b6cc1ba6ca",
+      "size": 19808,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/pwm-qti-lpg.ko",
+      "git_blob": "8bc9ef525aa9cc4ba788f051cf9bf4d20cc304e2",
+      "size": 59888,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/q6_dlkm.ko",
+      "git_blob": "e0766dbf7159cf46b1b5ea69af4e87e6e39f05fe",
+      "size": 17176,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/q6_notifier_dlkm.ko",
+      "git_blob": "e3cd98e4c1c720963ce90d46988a4edeb38aa913",
+      "size": 44880,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/q6_pdr_dlkm.ko",
+      "git_blob": "d4086607e91463402b97f51db1353dc6f9dea33b",
+      "size": 13584,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qbt_handler.ko",
+      "git_blob": "75bf8befd5c481b1b08b11a7fa6ad076560753c1",
+      "size": 67136,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qca_cld3_kiwi.ko",
+      "git_blob": "77be500c2487f77a5398ea86c9e9c64e7d63270d",
+      "size": 21932360,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qca_cld3_kiwi_v2.ko",
+      "git_blob": "984d53442cae6643524878e17f87ed2adc97dac6",
+      "size": 22488464,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qca_cld3_qca6490.ko",
+      "git_blob": "26cbb9e35680e5125a90eebd4987b2f74834a325",
+      "size": 20691656,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qce50_dlkm.ko",
+      "git_blob": "47a1a33c3478462e5f660087ee113b5862f614a6",
+      "size": 171704,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcedev-mod_dlkm.ko",
+      "git_blob": "60c9765af7057b4142101bada91db4a67d577e2e",
+      "size": 297136,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom-cpufreq-hw-debug.ko",
+      "git_blob": "0f59981b6a76cb899a7f13c4878768405ca1fdb3",
+      "size": 21712,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom-hv-haptics.ko",
+      "git_blob": "100bfd1be9c41d51ed5971a1ee75bc27859fe493",
+      "size": 218240,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom-i2c-pmic.ko",
+      "git_blob": "2dd255f3bfaac356a918b947a8003ff22590e0ce",
+      "size": 39376,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom-pon.ko",
+      "git_blob": "ee775123a96f32946836e9b126f59ade2d6de28f",
+      "size": 14488,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom-spmi-adc5-gen3.ko",
+      "git_blob": "16b8499f4c41893d997e059eac9c20fb401273a8",
+      "size": 61496,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom-spmi-temp-alarm.ko",
+      "git_blob": "807adc8001de5edfc2a2ba7d32e48b1296ccbcef",
+      "size": 28456,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom-vadc-common.ko",
+      "git_blob": "f551c23f8938986116ef222c2148950be12b2940",
+      "size": 39872,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_cpuss_sleep_stats.ko",
+      "git_blob": "ce9cb64bce605c2c2f53e2bec59db985bfa4fa99",
+      "size": 28960,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_edac.ko",
+      "git_blob": "f80ed99e8900b5a4b9de97a7b7061e2074d9bdcc",
+      "size": 21136,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_esoc.ko",
+      "git_blob": "7948673d06b99f8092536db850e4758c36b4c6cf",
+      "size": 197320,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_glink.ko",
+      "git_blob": "ef2ab2b3c2708505c3d7c5e1eba0fc242920f371",
+      "size": 113184,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_glink_smem.ko",
+      "git_blob": "6581325aaeb47c99f0317ccf7408d1d9aebc98ac",
+      "size": 23304,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_glink_spss.ko",
+      "git_blob": "d6bfd6ed18eaa26cacee42ecddfa5a0f85aa49e6",
+      "size": 21816,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_iommu_debug.ko",
+      "git_blob": "4ca8eb361707739cc3e5a34f430e194b3332fb22",
+      "size": 105176,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_ipc_lite.ko",
+      "git_blob": "0195758d2c40f46e5fe014a24f6ccebf44d28f38",
+      "size": 16768,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_lpm.ko",
+      "git_blob": "72f63ccdd60b6c0b6a0fc67cfa1e779471e5aed4",
+      "size": 110824,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_pil_info.ko",
+      "git_blob": "d1e5fdd24063df4e8cc39132b6982d2da9f4b1fa",
+      "size": 18800,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_q6v5.ko",
+      "git_blob": "7feb3748e2e9cbf7ba6d2457b5b5edf70459b03a",
+      "size": 29592,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_q6v5_pas.ko",
+      "git_blob": "f78f1a7d081e7e5f554f6e65b1ed48f1f4fb2900",
+      "size": 117944,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_ramdump.ko",
+      "git_blob": "ef5c57ef303fc8fdb7e9136091b5f68de3524193",
+      "size": 25072,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_smd.ko",
+      "git_blob": "778dcf8f6481f1eeec9fd56467ccc57a40195192",
+      "size": 47296,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_spss.ko",
+      "git_blob": "41458530c7f0255049d08a2135abd37b05d1a09e",
+      "size": 39216,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_sysmon.ko",
+      "git_blob": "666e615684227b860d2f01340dc8da2794362eb0",
+      "size": 48288,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcom_va_minidump.ko",
+      "git_blob": "aa4d77cf1973a850a7621989ecf79ec345651614",
+      "size": 40512,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qcrypto-msm_dlkm.ko",
+      "git_blob": "c6a813e6e30b8623459cc97721688907a31bb3e4",
+      "size": 170848,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qdss_bridge.ko",
+      "git_blob": "3dc86e8cae2156425bcb341f4298bfe7774349bd",
+      "size": 50464,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qfprom-sys.ko",
+      "git_blob": "75b000cfd46a04a85e9bd51f78c483aebbe6fa7e",
+      "size": 15456,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qmi_helpers.ko",
+      "git_blob": "f4fbe0d3a7b32dcd3fa2005bd60dde5ee9e1c8e7",
+      "size": 44416,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qpnp-amoled-regulator.ko",
+      "git_blob": "d562c3043f9132a1b99d0384ef0967adb76536ec",
+      "size": 33528,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qrng_dlkm.ko",
+      "git_blob": "2216a0fd8ab113003e3853055bf5d4bd920472c9",
+      "size": 26456,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qrtr-gunyah.ko",
+      "git_blob": "187d32f1c8bfebfcc18579baa1f19f90709e2ead",
+      "size": 34056,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qrtr-mhi.ko",
+      "git_blob": "940ecd89aef556ea0e830ffeafd0d1d300510ab4",
+      "size": 24376,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qrtr-smd.ko",
+      "git_blob": "4476be87939c77286bfd7f141e21ba449e937a4a",
+      "size": 17272,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qsee_ipc_irq_bridge.ko",
+      "git_blob": "d85c71a6c24de620531a19829eef899aaf19f81b",
+      "size": 35592,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qseecom_proxy.ko",
+      "git_blob": "fdcffc1fdcca088312561435957c4705dca3c2ab",
+      "size": 16328,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qti-fixed-regulator.ko",
+      "git_blob": "a5deed489d384b226a969c87c7e09568eb1e2fb7",
+      "size": 20360,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qti-glink-adc.ko",
+      "git_blob": "5193a552de4bfe284583f71c02a8a7058418af5a",
+      "size": 20664,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qti-ocp-notifier.ko",
+      "git_blob": "82ba3b181dea1ef202381e1a371300e72b348f7d",
+      "size": 18320,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qti_amoled_ecm.ko",
+      "git_blob": "93746ac7267a2443a1868a45f2189228cde7bb00",
+      "size": 41424,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qti_battery_charger.ko",
+      "git_blob": "9c07caa0ba4557fca72e9ecb175223e880552d4f",
+      "size": 224776,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qti_battery_debug.ko",
+      "git_blob": "8bf1728ee5afacab7f9c2403a43805e4f88b208c",
+      "size": 41624,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qti_cpufreq_cdev.ko",
+      "git_blob": "c63b66fe9c336dd39791fed1220a688ce27e48f8",
+      "size": 22184,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qti_devfreq_cdev.ko",
+      "git_blob": "b4d179b215464b296bfdee1818ad28baa3374e71",
+      "size": 18592,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qti_qmi_cdev.ko",
+      "git_blob": "f4e84a21886830eea92aa3688dc917a7c73ab998",
+      "size": 34968,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qti_qmi_sensor_v2.ko",
+      "git_blob": "094dcaa16d4d554fe11f88e0b6e0b43b0d817ee7",
+      "size": 43352,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/qti_userspace_cdev.ko",
+      "git_blob": "51ef07d8aeb8a7868c24ddccde27af29824eb7d1",
+      "size": 16544,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/radio-i2c-rtc6226-qca.ko",
+      "git_blob": "6b3d1ca34ad9d0667fda5cff523383e8005e15d0",
+      "size": 94056,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/rdbg.ko",
+      "git_blob": "1adf59396f62f17f4d7addd0be6d15f6ad58c604",
+      "size": 36448,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/realtek.ko",
+      "git_blob": "006ba84e0b772133fee154d5fcf3a50ab5afbc76",
+      "size": 45728,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/reboot-mode.ko",
+      "git_blob": "02de4f088824fa56d5235e207dd490569f2c946f",
+      "size": 18968,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/redriver.ko",
+      "git_blob": "df74c73052c523bd8414e0396d34cda08e65d715",
+      "size": 23696,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/repeater-i2c-eusb2.ko",
+      "git_blob": "2f3c51512bad4373fcbb4732f5537e08e55381a8",
+      "size": 25464,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/repeater-qti-pmic-eusb2.ko",
+      "git_blob": "8215356399d6b09ed915d47d3a8d62aa4037583b",
+      "size": 27056,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/repeater.ko",
+      "git_blob": "ecd07f43f17fa34613966b5b918b4323aac4a6de",
+      "size": 17568,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/rimps_log.ko",
+      "git_blob": "f4d0d62da23f93a7ca7426fa5d88e7cde73054ea",
+      "size": 31392,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/rmnet_aps.ko",
+      "git_blob": "6f03f399b442e1a88696c42d6486b7b9b391b87d",
+      "size": 45432,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/rmnet_core.ko",
+      "git_blob": "8899b8034b175ef49f45502b4443209ae09a473e",
+      "size": 591832,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/rmnet_ctl.ko",
+      "git_blob": "7221be640131ab6080aa55b0ff837076f73d8c2e",
+      "size": 30712,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/rmnet_offload.ko",
+      "git_blob": "f86a42444e3267c27657fcd41b2c12bacf5e0108",
+      "size": 52640,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/rmnet_perf.ko",
+      "git_blob": "31dcc523c276f198fb1c45685184b86d0b62d1e1",
+      "size": 16200,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/rmnet_perf_tether.ko",
+      "git_blob": "1aaa3cf891e6793d5bb2bc44eb11f1791c53fb8b",
+      "size": 29712,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/rmnet_sch.ko",
+      "git_blob": "847c3dfc4701dcaf1c70235e635dfa709e8ea8be",
+      "size": 21424,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/rmnet_shs.ko",
+      "git_blob": "d23a5a1518f955388c4e4afec03e8e952f5dc3c4",
+      "size": 363112,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/rmnet_wlan.ko",
+      "git_blob": "59185744fcab8e0be1bf3846cee3d3881bb21c0a",
+      "size": 108784,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/rndisipam.ko",
+      "git_blob": "3758fd81bbb87d59b1edfbc65ba42755390f86a4",
+      "size": 145440,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/rproc_qcom_common.ko",
+      "git_blob": "6d66ae8e2694af54f7c8f3824f41d49fc7893b96",
+      "size": 72248,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/rq_stats.ko",
+      "git_blob": "4de8ed9a3e0e13d6f1332904130068a253b77910",
+      "size": 16072,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/sdpm_clk.ko",
+      "git_blob": "0ee94d1de9e34ff18b20a627a02b70bb30c56f0b",
+      "size": 18904,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/sg.ko",
+      "git_blob": "054fc3b02828e97ea8ef99f4125cdf29d6f791a6",
+      "size": 147064,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/slim-qcom-ngd-ctrl.ko",
+      "git_blob": "9068a1c1fa841f185040cb6fdd696ff203ce069d",
+      "size": 136768,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/slimbus.ko",
+      "git_blob": "366cdae1f61145438c3247783509162465b357ca",
+      "size": 65360,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/smcinvoke_dlkm.ko",
+      "git_blob": "4275f7342045761005f6b98d1d206ebe0774d7f1",
+      "size": 333024,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/smp2p.ko",
+      "git_blob": "a1020da9861f59dd3c4df9f4c6cc86ad9709dcee",
+      "size": 36704,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/smp2p_sleepstate.ko",
+      "git_blob": "96666ed37b9405478815c1cfa0a546fe531ad880",
+      "size": 14800,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/snd-soc-add2010.ko",
+      "git_blob": "2032d424f3dd6ca1833c8fcfe24764bfe257d741",
+      "size": 38928,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/snd-soc-hdmi-codec.ko",
+      "git_blob": "b6db4b80f1a7c55daac6d70249d58b3bd80fb126",
+      "size": 39944,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/snd-soc-tas5805m.ko",
+      "git_blob": "bb8b183f4c763feae97a9b1badbfdee152610704",
+      "size": 36112,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/snd-usb-audio-qmi.ko",
+      "git_blob": "dcf685c5a20693e32f6a039ee58329a6f8961550",
+      "size": 102120,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/snd_event_dlkm.ko",
+      "git_blob": "2e36f21a6cc485b5c19ab548f6e9914777277771",
+      "size": 26728,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/soc_sleep_stats.ko",
+      "git_blob": "512676b0ab69a8bea8e620933785cf1a44fc3c66",
+      "size": 36608,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/spcom.ko",
+      "git_blob": "d6cd34f27fb39eb1768c4f08c5a5e21a97ea51a3",
+      "size": 180616,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/spf_core_dlkm.ko",
+      "git_blob": "d5b3f3f3ef49a30c03253827db4fdcfe07048951",
+      "size": 37032,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/spi-msm-geni.ko",
+      "git_blob": "8ff55e5cff7eca9bf5a11669a539d9977467fb44",
+      "size": 129192,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/spmi-pmic-arb-debug.ko",
+      "git_blob": "1e4e0d3a4c8b5be9898860d9b75926888a0b557e",
+      "size": 23200,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/sps_drv.ko",
+      "git_blob": "5b88d92bb6577815f38abc85fe7103957124e071",
+      "size": 506088,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/spss_utils.ko",
+      "git_blob": "0587230393a46700de4e20fe8a23ca95699d3492",
+      "size": 59344,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/stm_console.ko",
+      "git_blob": "1aec6d31f760fab33575dda46bc6911e597f2687",
+      "size": 13016,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/stm_core.ko",
+      "git_blob": "67663a5f821d2d13fc10bb49b6d29b144dfc24e7",
+      "size": 74656,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/stm_ftrace.ko",
+      "git_blob": "737dd8c5804aaec646c027a75ceeabe11170009a",
+      "size": 14184,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/stm_p_basic.ko",
+      "git_blob": "e164ae30069f1b6878359760f3855defd369399b",
+      "size": 13664,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/stm_p_ost.ko",
+      "git_blob": "fe7d5689b6e02d920c6fd347dbcc2c57c436078c",
+      "size": 13848,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/stm_st54se_gpio.ko",
+      "git_blob": "d47daadee8c7afd71f27ce0e436b87faa4f5b979",
+      "size": 20672,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/stub_dlkm.ko",
+      "git_blob": "2a7588b8209c94532e6e02b6903636332afd5991",
+      "size": 12672,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/subsystem_sleep_stats.ko",
+      "git_blob": "d240b66e86cf557a5ec5a7fe8f927541952c2a8e",
+      "size": 35624,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/swr_ctrl_dlkm.ko",
+      "git_blob": "494a73aafb4110e314fba4887800ab37dcda26f5",
+      "size": 142768,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/swr_dlkm.ko",
+      "git_blob": "8c0db283ac828c74b52bd5beeb286ce33bda5f64",
+      "size": 74936,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/swr_dmic_dlkm.ko",
+      "git_blob": "8b5002a87ae3e574aead114b639303ea33e5444d",
+      "size": 45232,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/swr_haptics_dlkm.ko",
+      "git_blob": "58b60572ffd41ab2454f5d9fa49d8563a0245523",
+      "size": 44344,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/sync_fence.ko",
+      "git_blob": "70bdb8d3ec1597135aad53cccb78b084afb56aca",
+      "size": 42680,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/synx-driver.ko",
+      "git_blob": "2d6df5080392e50d47fee81427a6d2d32935cfc4",
+      "size": 146224,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/sys_pm_vx.ko",
+      "git_blob": "7beef874129c8f5aa386ac90dcd461f7f91be48b",
+      "size": 30272,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/sysmon_subsystem_stats.ko",
+      "git_blob": "abbc7b89bea6e5db0f6439d65238fa77971f125f",
+      "size": 48512,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/tz_log_dlkm.ko",
+      "git_blob": "fa178cd98fb9f401ec3359126c7cc30bd4065355",
+      "size": 59192,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/ucsi_glink.ko",
+      "git_blob": "976558219a92b5d9d30aa892118e5c0dbd05a324",
+      "size": 36912,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/usb_bam.ko",
+      "git_blob": "2b9e775e502677670d2294f486a75a78153ea456",
+      "size": 98136,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/usb_f_ccid.ko",
+      "git_blob": "906f1662a7a2b87216566bf37fc8fb5cb3b5df8d",
+      "size": 56520,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/usb_f_cdev.ko",
+      "git_blob": "03f7f950396afb704e3aa90161c71f16cc701b48",
+      "size": 82536,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/usb_f_diag.ko",
+      "git_blob": "8f8711fae789e78de9418ac2f0fb76e2665f68ec",
+      "size": 50112,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/usb_f_gsi.ko",
+      "git_blob": "78f2093dff61eb2dc9038e1f363354b3977a45f6",
+      "size": 207296,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/usb_f_qdss.ko",
+      "git_blob": "99c442f23f8f04039e4276e6bb47589e73929e03",
+      "size": 60704,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/usbmon.ko",
+      "git_blob": "91e14e225e3f3bafcbcc5c7e54cf3b50dc999a85",
+      "size": 86368,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/videocc-crow.ko",
+      "git_blob": "49e37478f0ee32d58483bf960891310a3857a48d",
+      "size": 36504,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/wcd937x_dlkm.ko",
+      "git_blob": "bc7c814538165620fd3300a1329ad555c0cb56ac",
+      "size": 220528,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/wcd937x_slave_dlkm.ko",
+      "git_blob": "4cdac4c6c553e8150d6ee4069a3033482c2262d5",
+      "size": 30888,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/wcd938x_dlkm.ko",
+      "git_blob": "f07be6c3f67848a0012eb271ab670f51d48c1c26",
+      "size": 294000,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/wcd938x_slave_dlkm.ko",
+      "git_blob": "dd4cf942b6ccbed0ff8671e24cf6f82027e8e685",
+      "size": 31144,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/wcd939x_dlkm.ko",
+      "git_blob": "ffa795b27593125604ad57fec4643c5592466e89",
+      "size": 323056,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/wcd939x_slave_dlkm.ko",
+      "git_blob": "1a825ab76ab878f1a2b834ea4706cc68ee30ae08",
+      "size": 31120,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/wcd9xxx_dlkm.ko",
+      "git_blob": "23e34b4070da4f8b6ec00f999fafb0da45784d90",
+      "size": 60816,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/wcd_core_dlkm.ko",
+      "git_blob": "c26b58f6c3be17f8d0ad1c104fb9e3a226158bfe",
+      "size": 78328,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/wcd_usbss_i2c.ko",
+      "git_blob": "a51e9ce5bd083e8234f81a659112d520e64c3c29",
+      "size": 72024,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/wlan_firmware_service.ko",
+      "git_blob": "0ebcecc28dec433dbaa6ce3adada18dbe2587eb8",
+      "size": 104688,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/wsa883x_dlkm.ko",
+      "git_blob": "d62e56247d393b7d48ea48f957aa1e29a7f565d4",
+      "size": 113776,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/wsa884x_dlkm.ko",
+      "git_blob": "4e6fb83fb322438d8dd99a6a3d78d21ebc922e3c",
+      "size": 162824,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vendor_dlkm/xiaomi_touch.ko",
+      "git_blob": "5b44475f2be8f319930319bd7b0c5760281430b6",
+      "size": 41944,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "videocc-kalama.ko",
+      "git_blob": "0f4b7f7b8360b3dd6da83cbcd3aa95e538264d04",
+      "size": 378368,
+      "reason": "external prebuilt dependency"
+    },
+    {
+      "path": "vmlinux",
+      "git_blob": "60c8382df32003ebeb42f757c6737fa4592d2063",
+      "size": 502768808,
+      "reason": "oversized binary dependency requiring separate distribution"
+    }
+  ],
+  "verified_upstream_test_keys": []
+}
